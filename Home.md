@@ -1,7 +1,10 @@
-Welcome to the barriers-how-to wiki!
+<!-- Local Variables: -->
+<!-- ispell-dictionary: ru -->
+<!-- End: -->
 
-foo
+Этот документ описывает шаги, необходимые для установки шлагбаумов на территории
+ЖК 5 Звезд.
 
-bar
+## Содержание
 
-**baz**
+* [[01-preparing.md] Подготовка]
